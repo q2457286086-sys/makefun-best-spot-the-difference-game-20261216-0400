@@ -182,7 +182,16 @@ export function createGame(canvas) {
     if (id === "hint") useHint();
     else if (id === "pause") togglePause();
     else if (id === "restart") restartLevel();
-    else if (id === "menu") { state.screen = "title"; sound.playClick(); }
+    else if (id === "menu") {
+      // Leaving mid-level refunds this level's points, like restartLevel,
+      // so re-entering cannot farm the same finds twice.
+      if (state.screen === "playing" || state.screen === "paused") {
+        state.score -= state.levelScore;
+        state.levelScore = 0;
+      }
+      state.screen = "title";
+      sound.playClick();
+    }
     else if (id === "mute") {
       sound.setMuted(!sound.isMuted());
       buttons.find((b) => b.id === "mute").label = sound.isMuted() ? "Sound: Off" : "Sound: On";
@@ -528,7 +537,7 @@ export function createGame(canvas) {
     drawFooter();
     if (state.screen === "paused") {
       // Opaque cover so pausing cannot be used to study the panels.
-      ctx.fillStyle = "rgba(20,14,40,0.94)";
+      ctx.fillStyle = "rgba(20,14,40,1)";
       ctx.fillRect(LEFT_X, PANEL_Y, SCENE_W, SCENE_H);
       ctx.fillRect(RIGHT_X, PANEL_Y, SCENE_W, SCENE_H);
       drawOverlayPanel("Paused", ["The clock is frozen and the pictures are covered.", "Score " + state.score + " · " + remaining() + " differences left"], "Resume (P)", 340);

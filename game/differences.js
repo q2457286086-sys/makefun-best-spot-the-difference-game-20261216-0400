@@ -15,7 +15,7 @@ export const LEVELS = [
     differences: [
       { id: "lantern-glow", x: 92, y: 318, r: 30, kind: "recolour", label: "Stone lantern glows teal instead of rose" },
       { id: "extra-koi", x: 430, y: 448, r: 32, kind: "added", label: "A third koi swims in the pond" },
-      { id: "blossom-gap", x: 478, y: 200, r: 34, kind: "missing", label: "A blossom cluster is gone from the right tree" },
+      { id: "blossom-gap", x: 478, y: 200, r: 34, kind: "recolour", label: "A blossom cluster turned pale on the right tree" },
       { id: "bridge-flag", x: 310, y: 310, r: 28, kind: "missing", label: "The small flag on the bridge rail is missing" },
       { id: "petal-boat", x: 176, y: 470, r: 30, kind: "recolour", label: "The paper boat on the pond turned gold" },
     ],
@@ -26,7 +26,7 @@ export const LEVELS = [
     season: "Summer",
     timeLimit: 170,
     differences: [
-      { id: "umbrella-stripe", x: 128, y: 300, r: 34, kind: "recolour", label: "The beach umbrella lost its red stripe" },
+      { id: "umbrella-stripe", x: 136, y: 284, r: 50, kind: "recolour", label: "The beach umbrella lost its red stripe" },
       { id: "sail-band", x: 464, y: 203, r: 30, kind: "recolour", label: "The boat sail band changed colour" },
       { id: "stall-flag", x: 324, y: 270, r: 28, kind: "missing", label: "A bunting flag over the stall is missing" },
       { id: "extra-crab", x: 512, y: 466, r: 30, kind: "added", label: "An extra crab sits by the shells" },
@@ -45,7 +45,7 @@ export const LEVELS = [
       { id: "missing-cup", x: 452, y: 392, r: 28, kind: "missing", label: "A teacup vanished from the low table" },
       { id: "roof-tile", x: 300, y: 168, r: 30, kind: "recolour", label: "A patch of roof tiles changed shade" },
       { id: "paper-lantern", x: 528, y: 300, r: 30, kind: "missing", label: "The hanging paper lantern is missing" },
-      { id: "stepping-stone", x: 196, y: 472, r: 30, kind: "moved", label: "A stepping stone slid sideways" },
+      { id: "stepping-stone", x: 214, y: 472, r: 36, kind: "moved", label: "A stepping stone slid sideways" },
       { id: "kettle-steam", x: 412, y: 338, r: 26, kind: "missing", label: "Steam stopped rising from the kettle" },
     ],
   },
