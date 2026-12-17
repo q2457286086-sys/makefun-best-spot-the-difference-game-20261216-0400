@@ -1,0 +1,34 @@
+/* styles.css — page frame for Paper Cranes: centre the canvas, paper-dark
+   backdrop, no scrollbars. All game UI is drawn on the canvas itself. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #14101f;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+#wrap {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(1200px 700px at 50% 30%, #2a2145 0%, #14101f 70%);
+}
+
+canvas {
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  background: #1b1630;
+  touch-action: none;
+  cursor: pointer;
+}
